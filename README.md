@@ -1,4 +1,3 @@
-# d2c_warehouse_project
 # E-Commerce Data Warehouse
 
 ## Project Overview
