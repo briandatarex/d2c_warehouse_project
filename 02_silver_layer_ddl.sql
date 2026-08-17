@@ -96,3 +96,16 @@ CREATE TABLE IF NOT EXISTS silver.carts (
     total_quantity INT,
     load_timestamp TIMESTAMP
 );
+
+-- ============================================================
+-- Create Silver Cart Products Table
+-- ============================================================
+-- Stores item-level transactional information extracted
+-- from the raw cart JSON payload in the Bronze layer.
+CREATE TABLE IF NOT EXISTS silver.cart_products (
+    cart_id INT,
+    product_id INT,
+    product_name varchar(255),
+    price NUMERIC,
+    thumbnail varchar(255)
+);
