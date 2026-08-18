@@ -131,31 +131,6 @@ Users Carts   Products
    Cart Items
 ```
 
-## Project Structure
-
-```text
-project/
-│
-├── bronze/
-│   └── ...
-│
-├── silver/
-│   └── ...
-│
-├── gold/
-│   └── ...
-│
-├── scripts/
-│   └── ...
-│
-├── docs/
-│   └── ...
-│
-└── README.md
-```
-
-*The exact project structure may vary depending on the implementation.*
-
 ## Tools & Skills Demonstrated
 
 This project demonstrates practical experience with:
