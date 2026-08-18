@@ -1,4 +1,3 @@
-```sql
 /*
     Gold Layer
 
@@ -194,4 +193,3 @@ $$;
 
 -- Execute Gold Layer
 CALL load_gold_layer();
-```
